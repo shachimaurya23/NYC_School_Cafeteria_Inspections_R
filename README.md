@@ -27,7 +27,7 @@ This project uses exploratory data analysis and interactive visualization to fin
 
 ## Data
 
-- **Source:** *DOHMH School Cafeteria Inspections (2020–Present)*, NYC Open Data (extract downloaded 22 November 2026).
+- **Source:**[DOHMH School Cafeteria Inspections (2020–Present)*, NYC Open Data (extract downloaded 22 November 2026)](https://data.cityofnewyork.us/Health/DOHMH-School-Cafeteria-Inspections-2020-Present-/5ery-qagt/about_data).
 - **Size:** 20,535 rows and 25 columns.
 - **Coverage:** inspections from **21 November 2023 to 19 November 2026** (despite the "2020–Present" label), at **2,282 cafeterias**.
 - **Key variables:** cafeteria ID (`Record ID`), school name, borough, inspection date, cafeteria type (`Site Type`), violation code, description and severity level, permit holder (`Permittee`), neighbourhood (`NTA`) and latitude/longitude.
