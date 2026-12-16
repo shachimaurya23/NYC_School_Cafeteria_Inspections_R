@@ -39,8 +39,6 @@ This project uses exploratory data analysis and interactive visualization to fin
 | File | Description |
 |---|---|
 | `EDAV_School_Cafeteria_Inspections_R.ipynb` | Main analysis notebook (R kernel): data cleaning, all charts and written findings |
-| `DOHMH_School_Cafeteria_Inspections_(2020-Present)_20261122_2.csv` | Raw data from NYC Open Data (not modified) |
-
 | `README.md` | This file |
 
 ## How to run
@@ -49,8 +47,7 @@ The notebook is written in **R** and runs in **Google Colab** (R runtime) or **J
 
 1. **Google Colab:** open the notebook, choose *Runtime → Change runtime type → R*, then upload the CSV using the folder icon on the left sidebar. **Local Jupyter:** put the CSV in the same folder as the notebook and select the R kernel.
 2. Run *Runtime → Run all* (or run all cells in order). The first cell installs any missing packages: `tidyverse`, `plotly` and `scales` (`jsonlite` comes with tidyverse). In Colab this takes a few minutes.
-3. The notebook finds the CSV automatically; if it can't, set `DATA_PATH` in the first code cell to the file's full path.
+3. The notebook finds the CSV automatically once uploaded in the Files section; if it can't, set `DATA_PATH` in the first code cell to the file's full path.
 
 **Notes**
 - An internet connection is needed: charts load the plotly.js library from `cdn.plot.ly`, and the maps load background tiles from CARTO / OpenStreetMap.
-- Colab cannot display R's interactive htmlwidgets by itself, so the notebook includes a small
